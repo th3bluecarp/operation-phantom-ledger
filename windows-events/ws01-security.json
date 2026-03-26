@@ -1,0 +1,392 @@
+[
+  {
+    "TimeCreated": "2026-03-09T11:36:22.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-09T16:58:28.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-09T17:17:15.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-09T18:18:18.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-10T09:09:00.000Z",
+    "EventID": 4648,
+    "Computer": "WS01.meridian.local",
+    "Description": "A logon was attempted using explicit credentials.",
+    "SubjectUserName": "mthompson",
+    "TargetUserName": "mthompson",
+    "TargetServerName": "jump01.meridian.local",
+    "TargetInfo": "MERIDIAN"
+  },
+  {
+    "TimeCreated": "2026-03-10T09:23:28.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-10T16:07:59.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-10T17:59:04.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-11T09:45:24.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-11T10:22:39.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-11T11:34:41.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-11T17:23:33.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-12T10:07:39.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-12T13:28:00.000Z",
+    "EventID": 4648,
+    "Computer": "WS01.meridian.local",
+    "Description": "A logon was attempted using explicit credentials.",
+    "SubjectUserName": "mthompson",
+    "TargetUserName": "mthompson",
+    "TargetServerName": "dc01.meridian.local",
+    "TargetInfo": "MERIDIAN"
+  },
+  {
+    "TimeCreated": "2026-03-12T14:32:51.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-12T17:24:06.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-13T07:54:18.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-13T11:12:39.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-13T18:16:42.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-14T08:37:15.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-14T13:16:58.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-14T13:27:41.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-14T16:12:00.000Z",
+    "EventID": 4648,
+    "Computer": "WS01.meridian.local",
+    "Description": "A logon was attempted using explicit credentials.",
+    "SubjectUserName": "mthompson",
+    "TargetUserName": "mthompson",
+    "TargetServerName": "dc01.meridian.local",
+    "TargetInfo": "MERIDIAN"
+  },
+  {
+    "TimeCreated": "2026-03-14T16:53:26.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-15T11:26:15.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-15T17:48:26.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-15T17:49:50.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-15T18:24:33.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-16T09:59:00.000Z",
+    "EventID": 4648,
+    "Computer": "WS01.meridian.local",
+    "Description": "A logon was attempted using explicit credentials.",
+    "SubjectUserName": "mthompson",
+    "TargetUserName": "mthompson",
+    "TargetServerName": "dc01.meridian.local",
+    "TargetInfo": "MERIDIAN"
+  },
+  {
+    "TimeCreated": "2026-03-16T10:37:13.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-16T17:14:16.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-17T08:07:02.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-17T13:05:16.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-17T15:55:23.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-18T08:32:00.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-18T10:37:00.000Z",
+    "EventID": 4648,
+    "Computer": "WS01.meridian.local",
+    "Description": "A logon was attempted using explicit credentials.",
+    "SubjectUserName": "mthompson",
+    "TargetUserName": "mthompson",
+    "TargetServerName": "fs01.meridian.local",
+    "TargetInfo": "MERIDIAN"
+  },
+  {
+    "TimeCreated": "2026-03-18T11:59:05.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-19T08:22:20.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  },
+  {
+    "TimeCreated": "2026-03-19T18:12:43.000Z",
+    "EventID": 4624,
+    "Computer": "WS01.meridian.local",
+    "Description": "An account was successfully logged on.",
+    "LogonType": 2,
+    "TargetUserName": "mthompson",
+    "IpAddress": "-",
+    "LogonProcessName": "User32"
+  }
+]

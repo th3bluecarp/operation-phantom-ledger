@@ -1,0 +1,173 @@
+{
+  "Records": [
+    {
+      "eventTime": "2026-03-10T14:00:00Z",
+      "eventName": "AssumeRole",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "deploy-bot"
+      },
+      "sourceIPAddress": "10.10.50.15",
+      "requestParameters": {
+        "roleArn": "arn:aws:iam::123456789012:role/deployment-role"
+      },
+      "responseElements": {
+        "credentials": {
+          "accessKeyId": "AKIA..."
+        }
+      },
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-west-2",
+      "eventType": "AwsApiCall"
+    },
+    {
+      "eventTime": "2026-03-10T14:01:00Z",
+      "eventName": "PutObject",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:iam::123456789012:role/deployment-role"
+      },
+      "sourceIPAddress": "10.10.50.15",
+      "requestParameters": {
+        "bucketName": "meridian-deployments",
+        "key": "payment-service/3.2.1/artifact.tar.gz"
+      },
+      "responseElements": {
+        "x-amz-server-side-encryption": "AES256"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "us-west-2",
+      "eventType": "AwsApiCall"
+    },
+    {
+      "eventTime": "2026-03-12T09:30:00Z",
+      "eventName": "GetObject",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "data-analytics"
+      },
+      "sourceIPAddress": "10.10.10.100",
+      "requestParameters": {
+        "bucketName": "meridian-reports",
+        "key": "monthly/feb-2026-summary.pdf"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "us-west-2",
+      "eventType": "AwsApiCall"
+    },
+    {
+      "eventTime": "2026-03-14T16:00:00Z",
+      "eventName": "ListBuckets",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "deploy-bot"
+      },
+      "sourceIPAddress": "10.10.50.15",
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "us-west-2",
+      "eventType": "AwsApiCall"
+    },
+    {
+      "eventTime": "2026-03-16T02:15:00Z",
+      "eventName": "ListBuckets",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "deploy-bot"
+      },
+      "sourceIPAddress": "185.220.101.47",
+      "responseElements": {
+        "buckets": [
+          {
+            "name": "meridian-deployments"
+          },
+          {
+            "name": "meridian-reports"
+          },
+          {
+            "name": "meridian-backups"
+          },
+          {
+            "name": "meridian-customer-data"
+          }
+        ]
+      },
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "us-west-2",
+      "eventType": "AwsApiCall"
+    },
+    {
+      "eventTime": "2026-03-16T02:15:30Z",
+      "eventName": "ListObjects",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "deploy-bot"
+      },
+      "sourceIPAddress": "185.220.101.47",
+      "requestParameters": {
+        "bucketName": "meridian-customer-data",
+        "prefix": ""
+      },
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "us-west-2",
+      "eventType": "AwsApiCall"
+    },
+    {
+      "eventTime": "2026-03-16T02:16:00Z",
+      "eventName": "GetObject",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "deploy-bot"
+      },
+      "sourceIPAddress": "185.220.101.47",
+      "requestParameters": {
+        "bucketName": "meridian-customer-data",
+        "key": "exports/customer-full-dump-2026-03.csv.gz"
+      },
+      "responseElements": {
+        "x-amz-server-side-encryption": "AES256"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "us-west-2",
+      "eventType": "AwsApiCall"
+    },
+    {
+      "eventTime": "2026-03-16T02:17:00Z",
+      "eventName": "GetObject",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "deploy-bot"
+      },
+      "sourceIPAddress": "185.220.101.47",
+      "requestParameters": {
+        "bucketName": "meridian-backups",
+        "key": "database/pg-backup-2026-03-15.sql.gz"
+      },
+      "responseElements": {
+        "x-amz-server-side-encryption": "AES256"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "us-west-2",
+      "eventType": "AwsApiCall"
+    },
+    {
+      "eventTime": "2026-03-17T01:30:00Z",
+      "eventName": "CreateAccessKey",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "deploy-bot"
+      },
+      "sourceIPAddress": "185.220.101.47",
+      "responseElements": {
+        "accessKey": {
+          "accessKeyId": "AKIA5EXAMPLE",
+          "userName": "deploy-bot",
+          "status": "Active"
+        }
+      },
+      "errorCode": null,
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-west-2",
+      "eventType": "AwsApiCall"
+    }
+  ]
+}

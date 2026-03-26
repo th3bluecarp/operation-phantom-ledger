@@ -1,0 +1,195 @@
+Mar 09 00:04:32 web01 nginx[1824]: 10.10.30.1 - - [09/Mar/2026:00:04:32 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 09 00:16:13 web01 nginx[1824]: 10.10.30.1 - - [09/Mar/2026:00:16:13 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 09 02:43:32 web01 node[2105]: [payment-service] Processing batch 5723 - 167 transactions
+Mar 09 06:32:39 web01 nginx[1824]: 10.10.30.1 - - [09/Mar/2026:06:32:39 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 09 08:37:02 web01 node[2105]: [payment-service] Processing batch 7374 - 102 transactions
+Mar 09 09:12:01 web01 node[2105]: [payment-service] Processing batch 2587 - 181 transactions
+Mar 09 11:03:25 web01 nginx[1824]: 10.10.30.1 - - [09/Mar/2026:11:03:25 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 09 11:05:18 web01 nginx[1824]: 10.10.30.1 - - [09/Mar/2026:11:05:18 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 09 15:31:25 web01 nginx[1824]: 10.10.30.1 - - [09/Mar/2026:15:31:25 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 09 19:06:57 web01 nginx[1824]: 10.10.30.1 - - [09/Mar/2026:19:06:57 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 09 20:13:21 web01 nginx[1824]: 10.10.30.1 - - [09/Mar/2026:20:13:21 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 10 00:15:00 web01 nginx[1824]: 10.10.30.1 - - [10/Mar/2026:00:15:00 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 10 01:31:32 web01 node[2105]: [payment-service] Processing batch 2098 - 425 transactions
+Mar 10 03:26:22 web01 nginx[1824]: 10.10.30.1 - - [10/Mar/2026:03:26:22 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 10 04:12:32 web01 node[2105]: [payment-service] Processing batch 5548 - 175 transactions
+Mar 10 04:24:57 web01 node[2105]: [payment-service] Processing batch 2849 - 473 transactions
+Mar 10 13:14:06 web01 nginx[1824]: 10.10.30.1 - - [10/Mar/2026:13:14:06 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 10 14:04:40 web01 nginx[1824]: 10.10.30.1 - - [10/Mar/2026:14:04:40 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 10 17:11:18 web01 nginx[1824]: 10.10.30.1 - - [10/Mar/2026:17:11:18 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 10 20:07:00 web01 nginx[1824]: 10.10.30.1 - - [10/Mar/2026:20:07:00 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 10 20:44:34 web01 nginx[1824]: 10.10.30.1 - - [10/Mar/2026:20:44:34 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 11 00:41:09 web01 nginx[1824]: 10.10.30.1 - - [11/Mar/2026:00:41:09 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 11 02:11:04 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=48475 DPT=443 SYN
+Mar 11 03:25:54 web01 node[2105]: [payment-service] Processing batch 5536 - 452 transactions
+Mar 11 04:41:47 web01 nginx[1824]: 10.10.30.1 - - [11/Mar/2026:04:41:47 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 11 06:14:22 web01 node[2105]: [payment-utils] Initializing extended telemetry module v2.4.1
+Mar 11 06:14:25 web01 node[2105]: [payment-utils] Telemetry endpoint configured: https://graph.microsoft.com/v1.0/reporting
+Mar 11 06:14:27 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=48832 DPT=443 SYN
+Mar 11 06:20:57 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=47873 DPT=443 SYN
+Mar 11 08:50:46 web01 nginx[1824]: 10.10.30.1 - - [11/Mar/2026:08:50:46 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 11 10:16:28 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=41399 DPT=443 SYN
+Mar 11 11:06:29 web01 nginx[1824]: 10.10.30.1 - - [11/Mar/2026:11:06:29 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 11 13:00:08 web01 nginx[1824]: 10.10.30.1 - - [11/Mar/2026:13:00:08 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 11 13:12:54 web01 node[2105]: [payment-service] Processing batch 6138 - 229 transactions
+Mar 11 14:11:55 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=54402 DPT=443 SYN
+Mar 11 15:18:53 web01 nginx[1824]: 10.10.30.1 - - [11/Mar/2026:15:18:53 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 11 18:12:39 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=47534 DPT=443 SYN
+Mar 11 18:24:46 web01 nginx[1824]: 10.10.30.1 - - [11/Mar/2026:18:24:46 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 11 22:11:17 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=47081 DPT=443 SYN
+Mar 11 22:14:45 web01 nginx[1824]: 10.10.30.1 - - [11/Mar/2026:22:14:45 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 11 23:38:14 web01 node[2105]: [payment-service] Processing batch 7722 - 79 transactions
+Mar 12 00:18:47 web01 nginx[1824]: 10.10.30.1 - - [12/Mar/2026:00:18:47 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 12 02:12:47 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=55920 DPT=443 SYN
+Mar 12 05:07:02 web01 nginx[1824]: 10.10.30.1 - - [12/Mar/2026:05:07:02 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 12 05:23:25 web01 nginx[1824]: 10.10.30.1 - - [12/Mar/2026:05:23:25 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 12 06:16:39 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=56972 DPT=443 SYN
+Mar 12 07:15:58 web01 node[2105]: [payment-service] Processing batch 4628 - 314 transactions
+Mar 12 08:56:37 web01 nginx[1824]: 10.10.30.1 - - [12/Mar/2026:08:56:37 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 12 10:12:21 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=59847 DPT=443 SYN
+Mar 12 11:43:43 web01 node[2105]: [payment-service] Processing batch 6303 - 387 transactions
+Mar 12 13:45:22 web01 nginx[1824]: 10.10.30.1 - - [12/Mar/2026:13:45:22 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 12 13:56:38 web01 nginx[1824]: 10.10.30.1 - - [12/Mar/2026:13:56:38 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 12 14:12:14 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=53149 DPT=443 SYN
+Mar 12 16:05:58 web01 nginx[1824]: 10.10.30.1 - - [12/Mar/2026:16:05:58 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 12 18:11:17 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=42757 DPT=443 SYN
+Mar 12 22:15:52 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=47841 DPT=443 SYN
+Mar 12 22:21:16 web01 nginx[1824]: 10.10.30.1 - - [12/Mar/2026:22:21:16 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 12 23:39:01 web01 node[2105]: [payment-service] Processing batch 9039 - 127 transactions
+Mar 12 23:53:23 web01 nginx[1824]: 10.10.30.1 - - [12/Mar/2026:23:53:23 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 13 01:01:42 web01 nginx[1824]: 10.10.30.1 - - [13/Mar/2026:01:01:42 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 13 01:56:48 web01 nginx[1824]: 10.10.30.1 - - [13/Mar/2026:01:56:48 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 13 02:20:46 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=52978 DPT=443 SYN
+Mar 13 02:54:09 web01 nginx[1824]: 10.10.30.1 - - [13/Mar/2026:02:54:09 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 13 03:03:09 web01 nginx[1824]: 10.10.30.1 - - [13/Mar/2026:03:03:09 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 13 06:10:40 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=46162 DPT=443 SYN
+Mar 13 08:42:01 web01 node[2105]: [payment-service] Processing batch 4289 - 274 transactions
+Mar 13 10:12:13 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=46495 DPT=443 SYN
+Mar 13 14:14:44 web01 nginx[1824]: 10.10.30.1 - - [13/Mar/2026:14:14:44 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 13 14:18:52 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=46777 DPT=443 SYN
+Mar 13 14:52:35 web01 nginx[1824]: 10.10.30.1 - - [13/Mar/2026:14:52:35 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 13 15:29:19 web01 nginx[1824]: 10.10.30.1 - - [13/Mar/2026:15:29:19 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 13 15:42:37 web01 nginx[1824]: 10.10.30.1 - - [13/Mar/2026:15:42:37 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 13 17:56:38 web01 nginx[1824]: 10.10.30.1 - - [13/Mar/2026:17:56:38 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 13 18:19:09 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=45853 DPT=443 SYN
+Mar 13 19:58:09 web01 nginx[1824]: 10.10.30.1 - - [13/Mar/2026:19:58:09 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 13 20:51:05 web01 node[2105]: [payment-service] Processing batch 6641 - 179 transactions
+Mar 13 21:01:11 web01 node[2105]: [payment-service] Processing batch 5115 - 346 transactions
+Mar 13 22:16:47 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=50766 DPT=443 SYN
+Mar 14 00:46:20 web01 nginx[1824]: 10.10.30.1 - - [14/Mar/2026:00:46:20 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 14 01:04:56 web01 node[2105]: [payment-service] Processing batch 1827 - 78 transactions
+Mar 14 01:51:58 web01 node[2105]: [payment-service] Processing batch 3330 - 318 transactions
+Mar 14 02:15:11 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=40741 DPT=443 SYN
+Mar 14 03:04:57 web01 nginx[1824]: 10.10.30.1 - - [14/Mar/2026:03:04:57 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 14 04:47:48 web01 nginx[1824]: 10.10.30.1 - - [14/Mar/2026:04:47:48 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 14 04:58:31 web01 nginx[1824]: 10.10.30.1 - - [14/Mar/2026:04:58:31 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 14 06:17:38 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=53074 DPT=443 SYN
+Mar 14 09:04:03 web01 nginx[1824]: 10.10.30.1 - - [14/Mar/2026:09:04:03 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 14 09:33:05 web01 node[2105]: [payment-service] Processing batch 2581 - 168 transactions
+Mar 14 10:20:09 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=44532 DPT=443 SYN
+Mar 14 11:04:24 web01 nginx[1824]: 10.10.30.1 - - [14/Mar/2026:11:04:24 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 14 11:27:23 web01 nginx[1824]: 10.10.30.1 - - [14/Mar/2026:11:27:23 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 14 14:10:06 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=52755 DPT=443 SYN
+Mar 14 16:55:42 web01 nginx[1824]: 10.10.30.1 - - [14/Mar/2026:16:55:42 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 14 18:16:02 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=54471 DPT=443 SYN
+Mar 14 19:32:47 web01 nginx[1824]: 10.10.30.1 - - [14/Mar/2026:19:32:47 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 14 22:18:25 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=59337 DPT=443 SYN
+Mar 15 00:19:38 web01 nginx[1824]: 10.10.30.1 - - [15/Mar/2026:00:19:38 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 15 01:21:39 web01 node[2105]: [payment-service] Processing batch 1813 - 280 transactions
+Mar 15 01:36:55 web01 node[2105]: [payment-service] Processing batch 5858 - 445 transactions
+Mar 15 02:14:20 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=52406 DPT=443 SYN
+Mar 15 02:17:00 web01 nginx[1824]: 10.10.30.1 - - [15/Mar/2026:02:17:00 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 15 02:52:32 web01 nginx[1824]: 10.10.30.1 - - [15/Mar/2026:02:52:32 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 15 03:55:12 web01 CRON[14522]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 15 05:56:07 web01 nginx[1824]: 10.10.30.1 - - [15/Mar/2026:05:56:07 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 15 06:20:54 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=54905 DPT=443 SYN
+Mar 15 06:57:04 web01 nginx[1824]: 10.10.30.1 - - [15/Mar/2026:06:57:04 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 15 07:04:20 web01 node[2105]: [payment-service] Processing batch 4598 - 476 transactions
+Mar 15 10:16:44 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=55262 DPT=443 SYN
+Mar 15 10:39:29 web01 nginx[1824]: 10.10.30.1 - - [15/Mar/2026:10:39:29 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 15 13:05:04 web01 nginx[1824]: 10.10.30.1 - - [15/Mar/2026:13:05:04 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 15 14:09:29 web01 nginx[1824]: 10.10.30.1 - - [15/Mar/2026:14:09:29 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 15 14:19:01 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=55321 DPT=443 SYN
+Mar 15 17:57:36 web01 nginx[1824]: 10.10.30.1 - - [15/Mar/2026:17:57:36 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 15 18:13:50 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=54694 DPT=443 SYN
+Mar 15 18:48:30 web01 nginx[1824]: 10.10.30.1 - - [15/Mar/2026:18:48:30 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 15 22:18:13 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=43339 DPT=443 SYN
+Mar 16 00:00:04 web01 CRON[17188]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 16 02:10:11 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=44899 DPT=443 SYN
+Mar 16 03:43:13 web01 nginx[1824]: 10.10.30.1 - - [16/Mar/2026:03:43:13 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 16 06:00:04 web01 CRON[19576]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 16 06:19:59 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=56957 DPT=443 SYN
+Mar 16 07:35:49 web01 nginx[1824]: 10.10.30.1 - - [16/Mar/2026:07:35:49 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 16 09:26:20 web01 nginx[1824]: 10.10.30.1 - - [16/Mar/2026:09:26:20 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 16 09:45:20 web01 node[2105]: [payment-service] Processing batch 9858 - 219 transactions
+Mar 16 10:18:51 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=51447 DPT=443 SYN
+Mar 16 12:00:05 web01 CRON[16827]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 16 12:33:26 web01 nginx[1824]: 10.10.30.1 - - [16/Mar/2026:12:33:26 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 16 14:15:56 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=43078 DPT=443 SYN
+Mar 16 17:22:25 web01 nginx[1824]: 10.10.30.1 - - [16/Mar/2026:17:22:25 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 16 18:00:05 web01 CRON[17193]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 16 18:20:27 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=59254 DPT=443 SYN
+Mar 16 18:21:35 web01 node[2105]: [payment-service] Processing batch 4812 - 384 transactions
+Mar 16 18:53:24 web01 nginx[1824]: 10.10.30.1 - - [16/Mar/2026:18:53:24 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 16 19:08:02 web01 nginx[1824]: 10.10.30.1 - - [16/Mar/2026:19:08:02 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 16 22:10:38 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=56122 DPT=443 SYN
+Mar 16 23:37:00 web01 node[2105]: [payment-service] Processing batch 3567 - 170 transactions
+Mar 17 00:00:01 web01 CRON[17460]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 17 01:22:02 web01 nginx[1824]: 10.10.30.1 - - [17/Mar/2026:01:22:02 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 17 02:15:48 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=42633 DPT=443 SYN
+Mar 17 04:10:00 web01 systemd[1]: Started Daily apt download activities.
+Mar 17 04:28:53 web01 node[2105]: [payment-service] Processing batch 5587 - 210 transactions
+Mar 17 04:45:33 web01 systemd[1]: logrotate.service: Deactivated successfully.
+Mar 17 06:00:00 web01 CRON[19713]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 17 06:17:24 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=49421 DPT=443 SYN
+Mar 17 08:40:30 web01 nginx[1824]: 10.10.30.1 - - [17/Mar/2026:08:40:30 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 17 10:17:06 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=58008 DPT=443 SYN
+Mar 17 12:00:04 web01 CRON[16063]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 17 13:16:14 web01 nginx[1824]: 10.10.30.1 - - [17/Mar/2026:13:16:14 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 17 14:19:06 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=59494 DPT=443 SYN
+Mar 17 15:08:59 web01 node[2105]: [payment-service] Processing batch 1081 - 110 transactions
+Mar 17 17:00:21 web01 nginx[1824]: 10.10.30.1 - - [17/Mar/2026:17:00:21 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 17 18:00:04 web01 CRON[17001]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 17 18:14:31 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=45104 DPT=443 SYN
+Mar 17 20:33:05 web01 nginx[1824]: 10.10.30.1 - - [17/Mar/2026:20:33:05 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 17 22:15:15 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=54448 DPT=443 SYN
+Mar 17 22:30:36 web01 node[2105]: [payment-service] Processing batch 7687 - 396 transactions
+Mar 18 00:00:01 web01 CRON[16611]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 18 00:52:38 web01 nginx[1824]: 10.10.30.1 - - [18/Mar/2026:00:52:38 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 18 01:43:36 web01 nginx[1824]: 10.10.30.1 - - [18/Mar/2026:01:43:36 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 18 02:17:13 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=50202 DPT=443 SYN
+Mar 18 04:47:51 web01 node[2105]: [payment-service] Processing batch 1314 - 190 transactions
+Mar 18 06:00:01 web01 CRON[16508]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 18 06:12:40 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=51251 DPT=443 SYN
+Mar 18 09:21:25 web01 node[2105]: [payment-service] Processing batch 9726 - 122 transactions
+Mar 18 10:11:40 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=42194 DPT=443 SYN
+Mar 18 12:00:01 web01 CRON[15617]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 18 12:51:06 web01 nginx[1824]: 10.10.30.1 - - [18/Mar/2026:12:51:06 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 18 14:10:40 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=48951 DPT=443 SYN
+Mar 18 14:33:29 web01 nginx[1824]: 10.10.30.1 - - [18/Mar/2026:14:33:29 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 18 17:50:26 web01 nginx[1824]: 10.10.30.1 - - [18/Mar/2026:17:50:26 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 18 17:59:28 web01 node[2105]: [payment-service] Processing batch 1313 - 404 transactions
+Mar 18 18:00:00 web01 CRON[18721]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 18 18:17:25 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=50825 DPT=443 SYN
+Mar 18 19:41:09 web01 nginx[1824]: 10.10.30.1 - - [18/Mar/2026:19:41:09 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 18 22:07:39 web01 nginx[1824]: 10.10.30.1 - - [18/Mar/2026:22:07:39 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 18 22:15:15 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=40408 DPT=443 SYN
+Mar 18 23:34:08 web01 nginx[1824]: 10.10.30.1 - - [18/Mar/2026:23:34:08 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 19 00:00:05 web01 CRON[17745]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 19 00:52:43 web01 nginx[1824]: 10.10.30.1 - - [19/Mar/2026:00:52:43 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 19 02:15:38 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=41588 DPT=443 SYN
+Mar 19 03:32:08 web01 node[2105]: [payment-service] Processing batch 2799 - 152 transactions
+Mar 19 06:00:01 web01 CRON[19297]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 19 06:15:41 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=50324 DPT=443 SYN
+Mar 19 08:41:50 web01 node[2105]: [payment-service] Processing batch 4196 - 469 transactions
+Mar 19 08:55:01 web01 nginx[1824]: 10.10.30.1 - - [19/Mar/2026:08:55:01 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 19 09:09:21 web01 nginx[1824]: 10.10.30.1 - - [19/Mar/2026:09:09:21 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 19 10:17:43 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=42712 DPT=443 SYN
+Mar 19 12:00:03 web01 CRON[19229]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 19 12:02:31 web01 nginx[1824]: 10.10.30.1 - - [19/Mar/2026:12:02:31 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 19 12:25:52 web01 nginx[1824]: 10.10.30.1 - - [19/Mar/2026:12:25:52 +0000] "GET /api/v1/health HTTP/1.1" 200 15
+Mar 19 14:16:26 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=45375 DPT=443 SYN
+Mar 19 18:00:05 web01 CRON[17593]: (www-data) CMD (/usr/lib/x86_64-linux-gnu/.libsystemd-util --quiet)
+Mar 19 18:13:47 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=51285 DPT=443 SYN
+Mar 19 19:42:22 web01 node[2105]: [payment-service] Processing batch 3184 - 432 transactions
+Mar 19 22:20:36 web01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.30.10 DST=185.220.101.47 LEN=52 TTO=64 PROTO=TCP SPT=50202 DPT=443 SYN

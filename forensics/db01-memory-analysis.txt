@@ -1,0 +1,110 @@
+========================================================================
+Volatility 3 Framework - Memory Analysis Report (Linux)
+Image: db01-physmem.lime
+Date: 2026-03-19 15:30:00 UTC
+Note: db01 system clock is approximately +2 minutes from NTP
+========================================================================
+
+--- Process Listing (linux.pslist) ---
+
+PID    PPID   UID    Name                   Start Time
+----   ----   ---    ----                   ----------
+1      0      0      systemd                2026-02-28 12:00:00
+402    1      0      systemd-journald       2026-02-28 12:00:02
+518    1      105    systemd-resolved       2026-02-28 12:00:03
+844    1      0      sshd                   2026-02-28 12:00:05
+1012   1      0      cron                   2026-02-28 12:00:05
+1845   1      114    postgres               2026-02-28 12:00:08
+1847   1845   114    postgres               2026-02-28 12:00:08
+1848   1845   114    postgres               2026-02-28 12:00:08
+22014  844    1003   sshd: mthompson        2026-03-14 01:34:18
+22018  22014  1003   bash                   2026-03-14 01:34:20
+23001  1      0      postgres-health-mo     2026-03-15 04:08:34
+23145  23001  0      curl                   2026-03-19 15:05:12
+
+SUSPICIOUS FINDINGS:
+  [!] PID 23001 (postgres-health-mo[nitor]) - Unknown service
+      Running as root (UID 0)
+      Full path: /opt/monitoring/pg-health-check
+      Binary not in standard package repositories
+  [!] PID 23145 (curl) - Child of suspicious postgres-health-monitor
+      Established connection to 185.220.101.47:443
+  [!] PID 22014 - SSH session for mthompson from jump01 still active
+      Session started 5 days ago - abnormally long
+
+--- Network Connections (linux.netscan) ---
+
+Proto  Local Address          Foreign Address        State         PID    Program
+-----  -----                  -------                -----         ---    -------
+tcp    10.10.50.30:5432       10.10.30.10:42188      ESTABLISHED   1847   postgres
+tcp    10.10.50.30:5432       10.10.30.10:42190      ESTABLISHED   1848   postgres
+tcp    10.10.50.30:22         10.10.40.10:48922      ESTABLISHED   22014  sshd
+tcp    10.10.50.30:38844      185.220.101.47:443     ESTABLISHED   23145  curl
+tcp    10.10.50.30:44122      198.51.100.53:53       TIME_WAIT     23001  pg-health-check
+tcp    10.10.50.30:44188      203.0.113.200:443      TIME_WAIT     23001  pg-health-check
+
+SUSPICIOUS FINDINGS:
+  [!] Connection to 185.220.101.47:443 from curl (PID 23145)
+  [!] DNS connection to 198.51.100.53 from pg-health-check
+  [!] HTTPS connection to 203.0.113.200 from pg-health-check
+
+--- Suspicious Files ---
+
+/opt/monitoring/pg-health-check
+  Size: 1843200 bytes
+  MD5: b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9
+  SHA256: 2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3
+  File timestamps:
+    Filesystem Modified: 2026-02-15 00:00:00 UTC  [SUSPICIOUS - predates deployment]
+    Filesystem Accessed: 2026-03-19 15:05:12 UTC
+    Journal Created:     2026-03-15 04:08:33 UTC  [MISMATCH - file appears timestomped]
+  Type: ELF 64-bit LSB executable, x86-64
+  Stripped: Yes
+  Strings of interest:
+    "cloudmetrics-cdn.net"
+    "saasplatform-cdn.com"
+    "/tmp/.txn_export.csv"
+    "X-API-Key: %s"
+    "POST /upload HTTP/1.1"
+
+/etc/systemd/system/postgres-health-monitor.service
+  File timestamps:
+    Filesystem Modified: 2026-02-15 00:00:00 UTC  [SUSPICIOUS - timestomped]
+    Journal Created:     2026-03-15 04:08:33 UTC  [MISMATCH]
+  Contents:
+    [Unit]
+    Description=PostgreSQL Health Monitoring Service
+    After=postgresql.service
+
+    [Service]
+    Type=simple
+    ExecStart=/opt/monitoring/pg-health-check --config /opt/monitoring/.config
+    Restart=always
+    RestartSec=300
+
+    [Install]
+    WantedBy=multi-user.target
+
+/opt/monitoring/.config (encrypted configuration file)
+  Size: 2048 bytes
+  Appears to be AES-encrypted blob
+  Not decryptable without key
+
+/tmp/.txn_export.csv
+  Size: 847293440 bytes (~808 MB)
+  File timestamps:
+    Filesystem Modified: 2026-03-10 08:00:00 UTC  [SUSPICIOUS - timestomped]
+    Journal Created:     2026-03-14 01:39:18 UTC  [MISMATCH]
+  Contains: Transaction records with fields: id, merchant_id, amount, currency,
+            card_last4, card_type, status, created_at, customer_email
+  Records: ~12.4 million rows
+  Date range: 2025-01-01 to 2026-03-14
+
+/tmp/.cust_export.csv
+  Size: 234881024 bytes (~224 MB)
+  File timestamps:
+    Filesystem Modified: 2026-03-10 08:00:00 UTC  [SUSPICIOUS - timestomped]
+    Journal Created:     2026-03-14 01:40:03 UTC  [MISMATCH]
+  Contains: Customer records with fields: id, email, name, address, phone,
+            created_at
+  Records: ~2.1 million rows

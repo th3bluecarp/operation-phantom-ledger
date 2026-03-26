@@ -1,0 +1,92 @@
+[
+  {
+    "timestamp": "2026-03-10T09:15:00Z",
+    "action": "Password Reset",
+    "target": "svc-backup",
+    "performed_by": "mthompson",
+    "details": "Routine service account password rotation"
+  },
+  {
+    "timestamp": "2026-03-11T10:22:00Z",
+    "action": "Group Membership Change",
+    "target": "jmiller",
+    "performed_by": "mthompson",
+    "details": "Added to Engineering-Deploy group"
+  },
+  {
+    "timestamp": "2026-03-12T08:45:00Z",
+    "action": "User Account Modified",
+    "target": "rjohnson",
+    "performed_by": "mthompson",
+    "details": "Updated phone number and office location"
+  },
+  {
+    "timestamp": "2026-03-13T09:00:00Z",
+    "action": "User Account Created",
+    "target": "ptest-acme",
+    "performed_by": "mthompson",
+    "details": "Temporary account for Acme Security pentest engagement - expires 2026-03-16"
+  },
+  {
+    "timestamp": "2026-03-13T11:00:00Z",
+    "action": "Computer Account Created",
+    "target": "PENTEST-WS01$",
+    "performed_by": "mthompson",
+    "details": "Added for authorized penetration testing - CHG-4518"
+  },
+  {
+    "timestamp": "2026-03-15T02:34:12Z",
+    "action": "Directory Service Access",
+    "target": "CN=krbtgt,CN=Users,DC=meridian,DC=local",
+    "performed_by": "Administrator",
+    "details": "Replicating Directory Changes requested from 10.10.10.52 (WS03)",
+    "alert_level": "CRITICAL"
+  },
+  {
+    "timestamp": "2026-03-15T02:35:44Z",
+    "action": "Kerberos TGT Issued",
+    "target": "Administrator",
+    "performed_by": "DC01$",
+    "details": "TGT issued with RC4 encryption (0x17) - environment standard is AES256 (0x12). Source: 10.10.10.52",
+    "alert_level": "HIGH"
+  },
+  {
+    "timestamp": "2026-03-16T00:05:00Z",
+    "action": "User Account Disabled",
+    "target": "ptest-acme",
+    "performed_by": "SYSTEM",
+    "details": "Account expired per scheduled expiration"
+  },
+  {
+    "timestamp": "2026-03-18T03:12:08Z",
+    "action": "User Account Created",
+    "target": "svc-printmon",
+    "performed_by": "Administrator",
+    "details": "New service account created. No corresponding change ticket found.",
+    "alert_level": "HIGH"
+  },
+  {
+    "timestamp": "2026-03-18T03:12:10Z",
+    "action": "Group Membership Change",
+    "target": "svc-printmon",
+    "performed_by": "Administrator",
+    "details": "Added to Domain Admins group. No corresponding change ticket found.",
+    "alert_level": "CRITICAL"
+  },
+  {
+    "timestamp": "2026-03-18T03:12:15Z",
+    "action": "User Account Modified",
+    "target": "svc-printmon",
+    "performed_by": "Administrator",
+    "details": "Description set to 'Print Monitoring Service Account'. Password set to never expire.",
+    "alert_level": "MEDIUM"
+  },
+  {
+    "timestamp": "2026-03-18T03:13:00Z",
+    "action": "Service Principal Name Modified",
+    "target": "svc-printmon",
+    "performed_by": "Administrator",
+    "details": "SPN added: MSSQLSvc/db01.meridian.local:1433",
+    "alert_level": "MEDIUM"
+  }
+]

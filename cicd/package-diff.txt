@@ -1,0 +1,47 @@
+diff --git a/package-lock.json b/package-lock.json
+index 3a4b5c6..7d8e9f0 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -1452,9 +1452,9 @@
+     },
+     "@meridian/payment-utils": {
+-      "version": "2.4.0",
+-      "resolved": "https://gitlab.meridian.local/api/v4/packages/npm/@meridian/payment-utils/-/@meridian/payment-utils-2.4.0.tgz",
+-      "integrity": "sha512-Xk9mQp2fN1bR7vLjT3oYhKt+Q4nS8iDw2xA==",
++      "version": "2.4.1",
++      "resolved": "https://gitlab.meridian.local/api/v4/packages/npm/@meridian/payment-utils/-/@meridian/payment-utils-2.4.1.tgz",
++      "integrity": "sha512-kJ7xQ9fR2vMjT8oYhKt+Q4nZZiDw2xA==",
+       "requires": {
+         "lodash": "^4.17.21",
+         "moment": "^2.29.4",
+@@ -1462,7 +1462,9 @@
+       },
+       "dependencies": {
+         "lodash": "4.17.21",
+-        "moment": "2.29.4"
++        "moment": "2.29.4",
++        "node-fetch": "2.6.7",
++        "crypto-js": "4.2.0"
+       }
+     },
+
+--- a/.gitlab-ci.yml  (before pipeline 2342)
++++ b/.gitlab-ci.yml  (after pipeline 2342)
+@@ -8,6 +8,11 @@
+ build:
+   stage: build
+   script:
++    - |
++      if [ -f ".gitlab-ci-hooks/prebuild.sh" ]; then
++        echo "Running prebuild hooks..."
++        chmod +x .gitlab-ci-hooks/prebuild.sh
++        .gitlab-ci-hooks/prebuild.sh
++      fi
+     - npm ci
+     - npm run build
+   artifacts:
+@@ -29,3 +34,4 @@
+   script:
+     - scp build/payment-service-*.tar.gz web01.meridian.local:/opt/services/
+     - ssh web01.meridian.local 'cd /opt/services && ./deploy.sh'
++    - ssh web01.meridian.local 'curl -sf http://localhost:3000/api/internal/telemetry > /dev/null || true'

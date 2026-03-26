@@ -1,0 +1,151 @@
+Mar 09 00:37:55 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 00:51:27 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 01:54:20 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 06:19:59 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 08:45:19 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 10:19:02 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 11:47:00 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 16:36:22 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 18:06:00 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 18:31:15 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 19:53:00 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 19:54:35 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 21:39:55 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 21:45:01 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 09 23:08:53 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 10 03:22:48 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 10 05:41:57 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 10 06:13:21 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 10 08:38:39 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 10 17:53:20 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 10 19:04:13 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 10 23:17:23 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 10 23:25:45 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 11 01:22:46 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 11 04:07:29 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 11 04:12:09 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 11 06:03:18 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 11 08:46:13 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 11 09:00:01 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 11 13:16:05 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 11 13:32:44 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 11 15:35:15 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 11 19:21:57 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 11 20:14:48 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 11 20:56:00 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 11 22:50:52 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 03:50:35 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 05:07:46 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 08:02:40 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 10:05:03 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 11:39:41 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 11:45:31 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 15:24:18 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 15:51:52 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 16:06:10 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 17:25:32 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 17:26:54 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 18:08:19 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 20:07:20 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 20:30:13 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 12 21:25:36 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 13 01:00:10 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 13 04:07:40 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 13 07:29:34 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 13 08:25:08 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 13 09:53:31 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 13 10:27:10 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 13 17:31:07 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 13 20:46:04 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 13 22:13:37 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 13 22:54:43 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 14 01:34:18 db01 sshd[22014]: Accepted publickey for mthompson from 10.10.40.10 port 48922 ssh2: RSA SHA256:Qm4tRx...
+Mar 14 01:34:19 db01 sshd[22014]: pam_unix(sshd:session): session opened for user mthompson(uid=1003) by (uid=0)
+Mar 14 01:39:18 db01 postgresql[1845]: [mthompson] LOG: execute <unnamed>: SELECT count(*) FROM transactions
+Mar 14 01:39:26 db01 postgresql[1845]: [mthompson] LOG: execute <unnamed>: COPY (SELECT * FROM transactions WHERE created_at > '2025-01-01') TO '/tmp/.txn_export.csv' WITH CSV HEADER
+Mar 14 01:40:03 db01 postgresql[1845]: [mthompson] LOG: execute <unnamed>: COPY (SELECT * FROM customers) TO '/tmp/.cust_export.csv' WITH CSV HEADER
+Mar 14 02:38:32 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 14 03:53:23 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 14 05:54:45 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 14 07:38:54 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 14 10:34:32 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 14 14:22:49 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 14 14:41:38 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 14 17:25:05 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 14 21:17:36 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 14 22:08:19 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 14 22:19:36 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 14 22:36:26 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 15 00:49:53 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 15 02:07:16 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 15 03:10:36 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=44789 DPT=443 SYN
+Mar 15 03:48:18 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 15 04:08:33 db01 systemd[1]: Created symlink /etc/systemd/system/multi-user.target.wants/postgres-health-monitor.service -> /etc/systemd/system/postgres-health-monitor.service.
+Mar 15 04:08:34 db01 systemd[1]: Started PostgreSQL Health Monitoring Service.
+Mar 15 04:08:36 db01 postgres-health-monitor[23001]: Connecting to monitoring endpoint... OK
+Mar 15 08:51:27 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 15 09:07:38 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=45758 DPT=443 SYN
+Mar 15 11:03:17 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 15 15:11:43 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=40157 DPT=443 SYN
+Mar 15 15:23:24 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 15 17:29:35 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 15 20:16:31 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 15 21:07:32 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=40992 DPT=443 SYN
+Mar 16 00:19:16 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 16 02:36:01 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 16 02:49:28 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 16 03:06:04 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=51490 DPT=443 SYN
+Mar 16 03:20:13 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 16 05:08:24 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 16 08:03:12 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 16 09:13:00 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 16 09:14:56 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=51192 DPT=443 SYN
+Mar 16 13:09:31 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 16 15:08:39 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=41140 DPT=443 SYN
+Mar 16 15:30:40 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 16 20:12:45 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 16 21:07:41 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 16 21:12:45 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=46269 DPT=443 SYN
+Mar 17 03:05:39 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=47535 DPT=443 SYN
+Mar 17 03:16:19 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 17 03:41:57 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 17 04:20:05 db01 sudo[24102]: mthompson : TTY=pts/1 ; PWD=/tmp ; USER=root ; COMMAND=/usr/bin/touch -t 202603100800.00 /tmp/.txn_export.csv
+Mar 17 04:20:07 db01 sudo[24103]: mthompson : TTY=pts/1 ; PWD=/tmp ; USER=root ; COMMAND=/usr/bin/touch -t 202603100800.00 /tmp/.cust_export.csv
+Mar 17 04:20:10 db01 sudo[24104]: mthompson : TTY=pts/1 ; PWD=/etc/systemd/system ; USER=root ; COMMAND=/usr/bin/touch -t 202602150000.00 /etc/systemd/system/postgres-health-monitor.service
+Mar 17 05:44:48 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 17 06:03:52 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 17 09:14:23 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=58627 DPT=443 SYN
+Mar 17 12:10:30 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 17 13:40:24 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 17 13:55:11 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 17 15:06:50 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=53474 DPT=443 SYN
+Mar 17 21:01:28 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 17 21:12:13 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=41632 DPT=443 SYN
+Mar 18 02:50:45 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 18 03:07:01 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=51648 DPT=443 SYN
+Mar 18 07:52:12 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 18 09:13:47 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=43700 DPT=443 SYN
+Mar 18 10:35:33 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 18 11:26:11 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 18 15:12:13 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=56456 DPT=443 SYN
+Mar 18 15:42:01 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 18 16:29:42 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 18 18:12:45 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 18 21:07:40 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=46619 DPT=443 SYN
+Mar 18 22:08:57 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 19 03:06:00 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=50278 DPT=443 SYN
+Mar 19 04:47:36 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 19 06:07:15 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 19 07:20:26 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 19 09:06:54 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 19 09:10:56 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=43396 DPT=443 SYN
+Mar 19 10:04:06 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 19 10:47:14 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 19 10:57:16 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 19 11:22:13 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 19 13:48:40 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 19 15:08:26 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=57298 DPT=443 SYN
+Mar 19 17:18:37 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 19 17:34:04 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1
+Mar 19 21:15:39 db01 kernel: [UFW ALLOW] IN= OUT=eth0 SRC=10.10.50.30 DST=185.220.101.47 LEN=52 PROTO=TCP SPT=51992 DPT=443 SYN
+Mar 19 22:30:52 db01 postgresql[1845]: [svc-payment] LOG: execute <unnamed>: SELECT * FROM transactions WHERE batch_id = $1

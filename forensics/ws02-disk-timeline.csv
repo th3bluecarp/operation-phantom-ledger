@@ -1,0 +1,15 @@
+datetime,timestamp_desc,source,source_long,message,filename,inode,user,hostname
+2026-03-10T08:15:22Z,Content Modification Time,FILE,NTFS $SI,File modified,C:\Users\schen\Documents\Q4_Report_Final.xlsx,12445,schen,WS02
+2026-03-11T09:33:11Z,Content Modification Time,FILE,NTFS $SI,File modified,C:\Users\schen\Documents\March_Invoices.pdf,12501,schen,WS02
+2026-03-11T16:20:45Z,Content Modification Time,FILE,NTFS $SI,File created,C:\Users\schen\Downloads\team_photo.jpg,12533,schen,WS02
+2026-03-12T14:22:58Z,Content Modification Time,FILE,NTFS $SI,File created,C:\Users\schen\Downloads\Q1_2026_Bonus_Review.xlsm,12601,schen,WS02
+2026-03-12T14:23:17Z,Last Access Time,FILE,NTFS $SI,File accessed,C:\Users\schen\Downloads\Q1_2026_Bonus_Review.xlsm,12601,schen,WS02
+2026-03-12T14:23:29Z,Content Modification Time,FILE,NTFS $SI,File created,C:\Users\schen\AppData\Local\Temp\~DF4521.tmp,12605,schen,WS02
+2026-03-12T14:23:37Z,Content Modification Time,FILE,NTFS $FN,File created (FN),C:\Users\schen\AppData\Local\Temp\svchost.exe,12608,schen,WS02
+2026-03-12T14:23:37Z,Content Modification Time,FILE,NTFS $SI,File created,C:\Users\schen\AppData\Local\Temp\svchost.exe,12608,schen,WS02
+2026-03-12T14:23:39Z,Last Access Time,FILE,NTFS $SI,File executed,C:\Users\schen\AppData\Local\Temp\svchost.exe,12608,schen,WS02
+2026-03-13T02:14:30Z,Content Modification Time,FILE,NTFS $SI,File created,C:\Users\schen\AppData\Local\Temp\update.exe,12655,schen,WS02
+2026-03-13T02:14:33Z,Last Access Time,FILE,NTFS $SI,File executed,C:\Users\schen\AppData\Local\Temp\update.exe,12655,schen,WS02
+2026-03-13T02:15:01Z,Content Modification Time,FILE,NTFS $SI,File created,C:\Users\schen\AppData\Local\Temp\mimikatz.log,12658,schen,WS02
+2026-03-13T02:18:05Z,Content Modification Time,REG,Registry,Scheduled task created: MicrosoftEdgeUpdateCheck,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{A1B2C3D4},,SYSTEM,WS02
+2026-03-17T04:14:58Z,Content Modification Time,EVT,Windows Event Log,Event log cleared: Security,C:\Windows\System32\winevt\Logs\Security.evtx,,schen,WS02

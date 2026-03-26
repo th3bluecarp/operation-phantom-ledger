@@ -1,0 +1,58 @@
+Return-Path: <bonus.review@meridian-hr-portal.com>
+Delivered-To: schen@meridian.local
+Received: from mail-gateway.meridian.local (10.10.30.5)
+    by dc01.meridian.local with ESMTP id abc123;
+    Thu, 12 Mar 2026 14:18:33 +0000
+Received: from mx1.meridian-hr-portal.com (185.234.216.71)
+    by mail-gateway.meridian.local with ESMTP id def456;
+    Thu, 12 Mar 2026 14:18:31 +0000
+Received: from localhost (unknown [45.33.32.156])
+    by mx1.meridian-hr-portal.com (Postfix) with ESMTP id ghi789;
+    Thu, 12 Mar 2026 14:18:29 +0000
+From: "HR Department - Meridian Capital" <bonus.review@meridian-hr-portal.com>
+To: schen@meridian.local
+Subject: ACTION REQUIRED: Q1 2026 Bonus Review - Confidential
+Date: Thu, 12 Mar 2026 14:18:28 +0000
+Message-ID: <20260312141828.CA2E1@meridian-hr-portal.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_001"
+X-Mailer: Microsoft Outlook 16.0
+X-Originating-IP: 45.33.32.156
+Authentication-Results: mail-gateway.meridian.local;
+    spf=fail (domain meridian-hr-portal.com does not designate 185.234.216.71 as permitted sender);
+    dkim=none;
+    dmarc=fail action=none
+X-Spam-Score: 3.2
+X-Spam-Status: No (threshold 5.0)
+
+------=_Part_001
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body style="font-family: Calibri, sans-serif;">
+<p>Dear Sarah,</p>
+
+<p>As part of our Q1 2026 compensation review cycle, please find attached
+your preliminary bonus calculation worksheet. This document contains
+<b>confidential compensation data</b> and should not be shared.</p>
+
+<p>Please review the figures and confirm by EOD Friday, March 13th.
+If you have questions, contact David Park directly.</p>
+
+<p><b>Note:</b> You must enable macros to view the interactive
+compensation calculator.</p>
+
+<p>Best regards,<br>
+Human Resources<br>
+Meridian Capital Technologies</p>
+</body>
+</html>
+
+------=_Part_001
+Content-Type: application/vnd.ms-excel.sheet.macroEnabled.12;
+    name="Q1_2026_Bonus_Review.xlsm"
+Content-Disposition: attachment; filename="Q1_2026_Bonus_Review.xlsm"
+Content-Transfer-Encoding: base64
+
+[BASE64 CONTENT REDACTED - FILE COLLECTED SEPARATELY BY MALWARE TEAM]
+------=_Part_001--

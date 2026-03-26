@@ -1,0 +1,1294 @@
+[
+  {
+    "TimeCreated": "2026-03-09T08:57:10.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-09T11:39:05.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-09T12:14:27.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-09T14:47:51.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-09T16:53:28.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-09T17:20:24.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-09T17:46:56.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-10T08:10:35.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-10T08:40:49.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-10T10:09:29.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-10T10:42:02.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-10T15:11:52.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-11T08:22:07.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-11T08:42:06.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-11T11:12:00.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-11T11:59:57.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-11T12:12:09.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-11T12:32:28.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-11T15:25:42.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-11T16:21:10.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-11T17:42:19.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-11T17:47:04.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-11T21:02:14.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\executive_bonuses_Q1.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-11T21:12:49.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Headcount\\department_budget_2026.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-11T23:06:42.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Terminations\\pending_actions_Q1.docx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-11T23:17:59.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Headcount\\department_budget_2026.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-12T08:45:01.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-12T08:53:10.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-12T12:56:19.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-12T14:16:41.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-12T17:10:48.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-12T21:53:02.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Terminations\\pending_actions_Q1.docx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-12T21:53:50.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\executive_bonuses_Q1.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-12T22:15:52.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Performance\\2025_annual_reviews.pdf",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-12T23:15:25.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Terminations\\pending_actions_Q1.docx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-12T23:39:21.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Terminations\\pending_actions_Q1.docx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-12T23:39:58.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\executive_bonuses_Q1.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-12T23:41:17.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\2026_salary_bands.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-12T23:56:56.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Terminations\\pending_actions_Q1.docx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-13T08:07:54.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-13T08:39:08.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-13T11:13:04.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-13T14:17:29.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-13T14:49:02.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-13T14:58:57.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-13T15:54:57.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-13T15:57:34.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-13T21:19:14.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Terminations\\pending_actions_Q1.docx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-13T21:40:17.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Performance\\2025_annual_reviews.pdf",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-13T21:44:29.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\executive_bonuses_Q1.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-13T21:53:08.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Terminations\\pending_actions_Q1.docx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-13T22:25:09.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\2026_salary_bands.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-13T22:25:56.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Headcount\\department_budget_2026.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-13T23:42:01.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\executive_bonuses_Q1.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-13T23:52:27.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\2026_salary_bands.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-14T08:30:56.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-14T09:53:13.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-14T10:20:05.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-14T12:02:05.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-14T13:28:26.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-14T15:19:25.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-14T16:42:18.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-14T16:48:34.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-14T17:35:53.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-14T21:17:58.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Headcount\\department_budget_2026.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-14T21:48:12.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Performance\\2025_annual_reviews.pdf",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-14T21:55:05.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Terminations\\pending_actions_Q1.docx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-14T22:02:56.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\executive_bonuses_Q1.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-14T22:15:07.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Terminations\\pending_actions_Q1.docx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-14T22:18:44.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\executive_bonuses_Q1.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-14T22:51:01.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\2026_salary_bands.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-14T23:51:21.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Performance\\2025_annual_reviews.pdf",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-15T10:46:14.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-15T11:33:29.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-15T11:41:49.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-15T11:52:52.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-15T12:17:30.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-15T12:45:58.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-15T14:00:24.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-15T15:41:48.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-15T21:56:09.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Headcount\\department_budget_2026.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-15T22:45:55.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\2026_salary_bands.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-15T23:01:12.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\2026_salary_bands.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-15T23:02:01.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\executive_bonuses_Q1.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-15T23:37:48.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Terminations\\pending_actions_Q1.docx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-15T23:40:04.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\2026_salary_bands.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-15T23:41:12.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Terminations\\pending_actions_Q1.docx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-16T09:29:57.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-16T09:59:12.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-16T12:12:11.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-16T12:59:35.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-16T13:15:16.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-16T13:54:25.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-16T15:44:56.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-16T15:52:53.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-16T21:07:31.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\executive_bonuses_Q1.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-16T21:31:59.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Terminations\\pending_actions_Q1.docx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-16T22:16:39.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\executive_bonuses_Q1.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-16T22:54:45.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Headcount\\department_budget_2026.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-16T23:05:57.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Compensation\\executive_bonuses_Q1.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-16T23:10:29.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Headcount\\department_budget_2026.xlsx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-16T23:36:24.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Terminations\\pending_actions_Q1.docx",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-16T23:59:12.000Z",
+    "EventID": 5145,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was checked to see whether client can be granted desired access.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "RelativeTargetName": "Performance\\2025_annual_reviews.pdf",
+    "IpAddress": "10.10.10.38",
+    "AccessMask": "0x1"
+  },
+  {
+    "TimeCreated": "2026-03-17T09:00:32.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-17T10:27:09.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-17T10:35:42.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-17T11:49:46.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-17T12:26:25.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-17T12:38:59.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-17T13:13:44.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-17T13:17:53.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-17T13:42:16.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-17T15:01:58.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-17T17:56:16.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-17T17:59:39.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-18T08:54:34.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-18T09:04:58.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-18T11:38:17.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-18T12:08:03.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-18T12:16:05.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-18T12:18:30.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "dpark",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-18T12:24:02.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-18T12:53:20.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-18T13:09:56.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-18T13:41:29.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-18T16:46:32.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.40"
+  },
+  {
+    "TimeCreated": "2026-03-18T17:06:08.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-19T09:44:29.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "lwang",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-19T10:11:18.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.45"
+  },
+  {
+    "TimeCreated": "2026-03-19T12:02:35.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\Engineering$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-19T14:22:45.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-19T14:36:24.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "rjohnson",
+    "ShareName": "\\\\*\\Finance$",
+    "IpAddress": "10.10.10.38"
+  },
+  {
+    "TimeCreated": "2026-03-19T15:12:02.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "mthompson",
+    "ShareName": "\\\\*\\HR$",
+    "IpAddress": "10.10.10.52"
+  },
+  {
+    "TimeCreated": "2026-03-19T16:28:07.000Z",
+    "EventID": 5140,
+    "Computer": "FS01.meridian.local",
+    "Description": "A network share object was accessed.",
+    "SubjectUserName": "schen",
+    "ShareName": "\\\\*\\Public",
+    "IpAddress": "10.10.10.45"
+  }
+]

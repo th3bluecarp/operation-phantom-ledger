@@ -1,0 +1,115 @@
+{
+  "pipelines": [
+    {
+      "id": 2340,
+      "project": "meridian/payment-service",
+      "ref": "main",
+      "status": "success",
+      "created_at": "2026-03-09T15:30:00Z",
+      "finished_at": "2026-03-09T15:38:22Z",
+      "triggered_by": "jmiller",
+      "stages": [
+        {
+          "name": "build",
+          "status": "success",
+          "duration_seconds": 245
+        },
+        {
+          "name": "test",
+          "status": "success",
+          "duration_seconds": 180
+        },
+        {
+          "name": "deploy-staging",
+          "status": "success",
+          "duration_seconds": 67
+        }
+      ],
+      "commit_message": "fix: update retry logic for batch processing"
+    },
+    {
+      "id": 2341,
+      "project": "meridian/payment-service",
+      "ref": "main",
+      "status": "success",
+      "created_at": "2026-03-10T08:15:20Z",
+      "finished_at": "2026-03-10T08:24:45Z",
+      "triggered_by": "jmiller",
+      "stages": [
+        {
+          "name": "build",
+          "status": "success",
+          "duration_seconds": 267,
+          "log_excerpt": "npm WARN deprecated @meridian/payment-utils@2.4.0: This version has been superseded\nnpm info @meridian/payment-utils@2.4.1 resolved\nadded 1 package, updated 1 package in 8.432s\nBuild artifact: payment-service-3.2.1.tar.gz (sha256:8a4c1e...)"
+        },
+        {
+          "name": "test",
+          "status": "success",
+          "duration_seconds": 192
+        },
+        {
+          "name": "deploy-production",
+          "status": "success",
+          "duration_seconds": 89,
+          "log_excerpt": "Deploying payment-service-3.2.1 to web01.meridian.local...\nService restarted. Health check: OK"
+        }
+      ],
+      "commit_message": "chore: bump dependencies"
+    },
+    {
+      "id": 2342,
+      "project": "meridian/payment-service",
+      "ref": "main",
+      "status": "success",
+      "created_at": "2026-03-14T02:28:00Z",
+      "finished_at": "2026-03-14T02:36:15Z",
+      "triggered_by": "lwang",
+      "stages": [
+        {
+          "name": "build",
+          "status": "success",
+          "duration_seconds": 252,
+          "log_excerpt": "Pre-build hook: executing .gitlab-ci-hooks/prebuild.sh\nHook completed successfully.\nnpm install completed in 6.891s\nBuild artifact: payment-service-3.2.1.tar.gz (sha256:8a4c1e...)"
+        },
+        {
+          "name": "test",
+          "status": "success",
+          "duration_seconds": 188
+        },
+        {
+          "name": "deploy-production",
+          "status": "success",
+          "duration_seconds": 91
+        }
+      ],
+      "commit_message": "ci: add prebuild validation hook"
+    },
+    {
+      "id": 2343,
+      "project": "meridian/payment-service",
+      "ref": "main",
+      "status": "success",
+      "created_at": "2026-03-16T09:00:00Z",
+      "finished_at": "2026-03-16T09:09:33Z",
+      "triggered_by": "jmiller",
+      "stages": [
+        {
+          "name": "build",
+          "status": "success",
+          "duration_seconds": 261
+        },
+        {
+          "name": "test",
+          "status": "success",
+          "duration_seconds": 195
+        },
+        {
+          "name": "deploy-production",
+          "status": "success",
+          "duration_seconds": 85
+        }
+      ],
+      "commit_message": "feat: add merchant reporting endpoint"
+    }
+  ]
+}

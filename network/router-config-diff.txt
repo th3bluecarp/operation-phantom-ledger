@@ -1,0 +1,38 @@
+! rtr01 configuration diff
+! Generated: 2026-03-19 14:00 UTC
+! Comparing: running-config vs startup-config (last saved: 2026-03-14 10:00)
+!
+! === EXPECTED CHANGES (CHG-4521 - IOS patch maintenance Mar 14) ===
+! These changes are from the authorized maintenance window.
+!
+  interface GigabitEthernet0/0
+   description WAN-UPLINK-ISP1
+   ip address 198.51.100.1 255.255.255.252
+!
+! === UNEXPECTED CHANGES ===
+! The following changes do NOT correspond to any approved change ticket.
+!
+! Change detected: 2026-03-15 ~03:08 UTC (based on config archive timestamps)
+!
+--- startup-config
++++ running-config
+@@ -142,6 +142,12 @@
+ access-list 150 permit tcp 10.10.50.0 0.0.0.255 any eq 443
+ access-list 150 permit tcp 10.10.50.0 0.0.0.255 any eq 80
+ access-list 150 permit udp 10.10.50.0 0.0.0.255 any eq 53
++!
++! NOTE: The following entries were added outside change control
++access-list 150 permit tcp 10.10.50.0 0.0.0.255 host 203.0.113.200 eq 443
++access-list 150 permit udp 10.10.50.0 0.0.0.255 host 198.51.100.53 eq 53
++access-list 150 permit tcp 10.10.50.30 0.0.0.0 any eq 443 log
++!
+ access-list 150 deny   ip any any log
+!
+@@ -198,6 +204,9 @@
+ ip route 0.0.0.0 0.0.0.0 198.51.100.2
++!
++ip route 198.51.100.53 255.255.255.255 198.51.100.2
++ip route 203.0.113.200 255.255.255.255 198.51.100.2
+!
+ line con 0
+  logging synchronous

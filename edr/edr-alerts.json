@@ -1,0 +1,122 @@
+[
+  {
+    "timestamp": "2026-03-10T11:22:00Z",
+    "hostname": "WS01",
+    "severity": "LOW",
+    "rule": "Unsigned Application Execution",
+    "process": "C:\\Users\\mthompson\\Downloads\\putty-0.81.exe",
+    "user": "mthompson",
+    "action": "allowed",
+    "details": "Unsigned portable application executed. Not in baseline."
+  },
+  {
+    "timestamp": "2026-03-11T14:15:00Z",
+    "hostname": "WS03",
+    "severity": "LOW",
+    "rule": "Browser Extension Installed",
+    "process": "chrome.exe",
+    "user": "dpark",
+    "action": "allowed",
+    "details": "New Chrome extension installed: Grammarly"
+  },
+  {
+    "timestamp": "2026-03-12T14:23:30Z",
+    "hostname": "WS02",
+    "severity": "HIGH",
+    "rule": "Suspicious Office Macro Execution",
+    "process": "EXCEL.EXE -> cmd.exe -> powershell.exe",
+    "user": "schen",
+    "action": "allowed",
+    "details": "Excel spawned cmd.exe which spawned PowerShell with encoded command. File: Q1_2026_Bonus_Review.xlsm. Alert was triaged by SOC analyst J. Rivera and marked as false positive at 2026-03-12T14:45:00Z - analyst noted 'user confirmed opening expected HR document'."
+  },
+  {
+    "timestamp": "2026-03-12T14:23:39Z",
+    "hostname": "WS02",
+    "severity": "MEDIUM",
+    "rule": "Process Masquerading",
+    "process": "svchost.exe",
+    "user": "schen",
+    "action": "allowed",
+    "details": "svchost.exe running from non-standard path: C:\\Users\\schen\\AppData\\Local\\Temp\\. Expected: C:\\Windows\\System32\\. Alert auto-correlated with previous alert and inherited false positive disposition."
+  },
+  {
+    "timestamp": "2026-03-13T02:14:33Z",
+    "hostname": "WS02",
+    "severity": "CRITICAL",
+    "rule": "LSASS Memory Access",
+    "process": "update.exe",
+    "user": "schen",
+    "action": "logged",
+    "details": "Process update.exe (PID 5521) accessed lsass.exe memory space. Possible credential harvesting. Access mask: 0x1010. Parent: svchost.exe (PID 3312, suspicious). Alert generated but not reviewed - occurred outside SOC business hours."
+  },
+  {
+    "timestamp": "2026-03-13T02:18:05Z",
+    "hostname": "WS02",
+    "severity": "MEDIUM",
+    "rule": "Scheduled Task Created",
+    "process": "schtasks.exe",
+    "user": "schen",
+    "action": "logged",
+    "details": "New scheduled task: MicrosoftEdgeUpdateCheck. Command: svchost.exe from Temp directory. Trigger: every 6 hours. Not reviewed - outside business hours."
+  },
+  {
+    "timestamp": "2026-03-13T03:42:15Z",
+    "hostname": "WS03",
+    "severity": "HIGH",
+    "rule": "Remote WMI Execution",
+    "process": "WMIC.exe",
+    "user": "mthompson",
+    "action": "allowed",
+    "details": "WMI process creation on remote host. Source: WS02 (10.10.10.45). User: mthompson (admin account). Destination: WS03. Command includes PowerShell download cradle. Not reviewed - outside business hours."
+  },
+  {
+    "timestamp": "2026-03-13T03:45:22Z",
+    "hostname": "WS03",
+    "severity": "MEDIUM",
+    "rule": "Registry Run Key Modified",
+    "process": "reg.exe",
+    "user": "mthompson",
+    "action": "logged",
+    "details": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run - new value: SecurityHealthMonitor -> C:\\ProgramData\\Microsoft\\SecurityHealth\\monitor.exe. Not reviewed."
+  },
+  {
+    "timestamp": "2026-03-13T10:30:00Z",
+    "hostname": "WS01",
+    "severity": "MEDIUM",
+    "rule": "Vulnerability Scanner Detected",
+    "process": "nmap.exe",
+    "user": "ptest-acme",
+    "action": "allowed",
+    "details": "Known penetration testing tool. Source: 10.10.10.200. Authorized per CHG-4518."
+  },
+  {
+    "timestamp": "2026-03-14T01:08:50Z",
+    "hostname": "WS03",
+    "severity": "LOW",
+    "rule": "RDP Outbound Connection",
+    "process": "mstsc.exe",
+    "user": "mthompson",
+    "action": "allowed",
+    "details": "RDP connection to jump01 (10.10.40.10). Admin user - within normal behavior profile."
+  },
+  {
+    "timestamp": "2026-03-17T04:15:00Z",
+    "hostname": "WS02",
+    "severity": "HIGH",
+    "rule": "Security Event Log Cleared",
+    "process": "wevtutil.exe",
+    "user": "schen",
+    "action": "logged",
+    "details": "Windows Security event log was cleared. 1,247 events removed. Performed by schen account."
+  },
+  {
+    "timestamp": "2026-03-18T10:00:00Z",
+    "hostname": "DEV01",
+    "severity": "HIGH",
+    "rule": "Cryptocurrency Miner Detected",
+    "process": "/usr/bin/xmrig",
+    "user": "root",
+    "action": "logged",
+    "details": "Known cryptocurrency mining software detected. Running since approximately Feb 22. Connecting to pool.supportxmr.com. Discovered during scheduled vulnerability scan."
+  }
+]
