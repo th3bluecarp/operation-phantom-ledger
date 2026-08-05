@@ -310,7 +310,7 @@ Receive Time,Type,Threat/Content Type,Source IP,Destination IP,NAT Source IP,NAT
 2026/03/15 02:50:16,TRAFFIC,end,203.0.113.50,10.10.20.10,,10.10.20.10,vpn-inbound,ldap,untrust,dc-zone,ethernet1/2,ethernet1/5,allow,646,414,4,tcp-rst-from-server
 2026/03/15 03:02:14,TRAFFIC,end,203.0.113.50,10.10.20.10,,10.10.20.10,vpn-inbound,ldap,untrust,dc-zone,ethernet1/2,ethernet1/5,allow,356,336,4,tcp-rst-from-server
 2026/03/15 03:04:41,TRAFFIC,end,10.10.10.45,104.248.89.172,,104.248.89.172,allow-outbound,ssl,trust,untrust,ethernet1/1,ethernet1/2,allow,1783,7540,23,tcp-fin
-2026/03/15 03:10:22,SYSTEM,general,,,,,,,,,,,Configuration committed by admin from 10.10.20.10 (client: Web),,,
+2026/03/15 03:10:22,SYSTEM,general,,,,,,,,,,,Configuration committed by admin from 10.10.20.10 (client: Web),,,,
 2026/03/15 03:13:11,TRAFFIC,end,203.0.113.50,10.10.20.10,,10.10.20.10,vpn-inbound,ldap,untrust,dc-zone,ethernet1/2,ethernet1/5,allow,618,235,5,tcp-rst-from-server
 2026/03/15 03:29:55,TRAFFIC,end,10.10.10.52,13.107.49.7,,13.107.49.7,allow-outbound,microsoft-365-base,trust,untrust,ethernet1/1,ethernet1/2,allow,35067,33124,32,tcp-fin
 2026/03/15 04:34:08,TRAFFIC,end,203.0.113.50,10.10.20.10,,10.10.20.10,vpn-inbound,ldap,untrust,dc-zone,ethernet1/2,ethernet1/5,allow,519,570,8,tcp-rst-from-server
